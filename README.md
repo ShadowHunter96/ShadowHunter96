@@ -11,7 +11,7 @@
 <tr>
 <td>
 
-- 🔭 I’m currently working on **internal project in Solutia s.r.o.**
+- 🔭 I’m currently working on **internal project in 1.pf s.r.o.**
 - 🌱 I’m currently learning **Spring, React, Vaadin, LiquidBase**
 - 👯 I’m looking to collaborate on **Java/React projects**
 - 🤝 I’m looking for help with **Java/React projects**
